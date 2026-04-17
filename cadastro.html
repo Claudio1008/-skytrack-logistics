@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkyTrack - Cadastro de Drone</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header id="nave">
+        <h1>🛸 SkyTrack Logistics</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Dashboard</a></li>
+                <li><a href="cadastro.html">Cadastrar Drone</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Registro de Novos Drones</h2>
+
+        <form action="#" method="POST">
+            <div>
+                <label for="nome">Nome do Drone:</label>
+                <input type="text" id="nome" name="nome" placeholder="Ex: SkyRunner X" required>
+            </div>
+
+            <div>
+                <label for="serial">Número de Série:</label>
+                <input type="text" id="serial" name="serial" minlength="8" placeholder="Mínimo 8 caracteres" required>
+            </div>
+
+            <div>
+                <label for="bateria">Autonomia de Bateria (min):</label>
+                <input type="number" id="bateria" name="bateria" max="120" placeholder="Máx 120 min" required>
+            </div>
+
+            <div>
+                <label for="setor">Setor:</label>
+                <select id="setor" name="setor">
+                    <option value="entrega-rapida">Entrega Rápida</option>
+                    <option value="pesada">Pesada</option>
+                    <option value="inspecao">Inspeção</option>
+                </select>
+            </div>
+
+            <fieldset>
+                <legend>Estado do Drone</legend>
+                <div style="flex-direction: row; display: flex; align-items: center; gap: 8px;">
+                    <input type="radio" id="ativo" name="estado" value="ativo" checked>
+                    <label for="ativo" style="margin: 0;">Ativo</label>
+                </div>
+
+                <div style="flex-direction: row; display: flex; align-items: center; gap: 8px;">
+                    <input type="radio" id="manutencao" name="estado" value="manutencao">
+                    <label for="manutencao" style="margin: 0;">Em Manutenção</label>
+                </div>
+            </fieldset>
+
+            <div>
+                <label for="senha">Senha do Operador:</label>
+                <input type="password" id="senha" name="senha" placeholder="Digite sua senha" required>
+            </div>
+
+            <button type="submit">Cadastrar Drone</button>
+        </form>
+    </main>
+
+    <button id="sos-btn" style="position: fixed; bottom: 20px; right: 20px; z-index: 999;">
+        SOS / Ajuda
+    </button>
+
+    <footer>
+        <p>&copy; 2024 SkyTrack Drones</p>
+    </footer>
+
+</body>
+
+</html>

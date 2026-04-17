@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkyTrack - Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>🛸 SkyTrack Logistics</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Dashboard</a></li>
+                <li><a href="cadastro.html">Cadastrar Drone</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="resumo-frota">
+            <h2>Resumo da Frota</h2>
+            <div class="table-container">
+                <table border="1">
+                    <thead>
+                        <tr>
+                            <th>Modelo do Drone</th>
+                            <th>Nº de Série</th>
+                            <th>Autonomia</th>
+                            <th>Setor</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>DJI Air 3S Standard</td>
+                            <td>AS3-2024-X9RT82</td>
+                            <td>45 min</td>
+                            <td>Inspeção</td>
+                            <td><span class="status-online">Ativo</span></td>
+                        </tr>
+                        <tr>
+                            <td>DJI Matrice 300 RTK</td>
+                            <td>MTX-9981-B2C1</td>
+                            <td>55 min</td>
+                            <td>Pesada</td>
+                            <td><span class="status-online">Ativo</span></td>
+                        </tr>
+                        <tr>
+                            <td>SkyTrack Swift X1</td>
+                            <td>SWX-1122-Z0Z0</td>
+                            <td>30 min</td>
+                            <td>Entrega Rápida</td>
+                            <td><span class="status-alerta">Em Revisão</span></td>
+                        </tr>
+                        <tr>
+                            <td>Phantom 4 Pro V2.0</td>
+                            <td>PHT-7733-K9L4</td>
+                            <td>28 min</td>
+                            <td>Inspeção</td>
+                            <td><span class="status-erro">Manutenção</span></td>
+                        </tr>
+                        <tr>
+                            <td>Mavic 3 Enterprise</td>
+                            <td>MVC-4455-M1N2</td>
+                            <td>46 min</td>
+                            <td>Segurança</td>
+                            <td><span class="status-online">Ativo</span></td>
+                        </tr>
+                        <tr>
+                            <td>SkyTrack Heavy Lifter</td>
+                            <td>HLF-8800-P0Q9</td>
+                            <td>120 min</td>
+                            <td>Pesada</td>
+                            <td><span class="status-online">Ativo</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="cards-alerta">
+            <h2>Cards de Alerta</h2>
+
+            <article class="card status-online">
+                <h3>Drone #0988 - Bateria OK</h3>
+                <p>O drone está com carga total e operando normalmente.</p>
+                <span>Status: Estável</span>
+            </article>
+
+            <article class="card status-alerta">
+                <h3>Drone #1204 - Revisão de Propulsores</h3>
+                <p>Necessita de ajuste preventivo nos motores antes do próximo voo.</p>
+                <span>Prioridade: Média</span>
+            </article>
+
+            <article class="card status-erro">
+                <h3>Drone #2055 - Falha Crítica</h3>
+                <p>Hélice traseira quebrada após colisão. Manutenção urgente.</p>
+                <span>Status: Quebrado</span>
+            </article>
+        </section>
+    </main>
+
+    <button id="sos-btn">SOS / Ajuda</button>
+
+    <footer>
+        <p>&copy; 2024 SkyTrack Drones. Todos os direitos reservados.</p>
+        <address>Contato: suporte@skytrack.com.br</address>
+    </footer>
+
+</body>
+
+</html>
